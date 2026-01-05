@@ -18,7 +18,7 @@ I'm a passionate software developer who loves building **clean**, **scalable**, 
 const alireza = {
     location: "Netherlands 🇳🇱",
     currentFocus: "Ethical Hacking & Cybersecurity",
-    workingOn: ["HA_CarPlay"],
+    workingOn: ["TheHorseRace"],
     openTo: ["Open Source", "FiveM Scripting", "Interesting Projects"],
     funFact: "I turn coffee into code ☕️"
 };
@@ -29,8 +29,8 @@ const alireza = {
 ## 🎯 Current Focus
 
 - 🔐 **Learning:** Ethical Hacking & Penetration Testing
-- 💻 **Building:** HA_CarRadio - Dynamic Music Car Play
-- 🚗 **Developing:** HA_CarPlay Integration
+- 💻 **Building:** TheHorseRace - Racing horcse game
+- 🚗 **Developing:** TheHorseRace Integration
 - 🎮 **Creating:** FiveM Scripts & Resources
 
 ---
