@@ -2,10 +2,10 @@
   
 # 👋 Hi, I'm Alireza
 
-### Software Developer | Open Source Contributor
+### Bilingual Software Engineer | Open Source Contributor
 
-[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/5nX3Rwbphw)
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/alireza928)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://st1738846578.splsites.nl/)
 
 </div>
 
@@ -13,14 +13,14 @@
 
 ## 🚀 About Me
 
-I'm a passionate software developer who loves building **clean**, **scalable**, and **user-friendly** solutions. I enjoy learning new technologies, collaborating on open-source projects, and continuously improving my craft.
+I'm an ambitious **Bilingual Software Engineering student** who loves building clean, scalable, and user-friendly solutions. I have a background in **IT Support** and I enjoy learning new technologies, from ethical hacking to engineering transport drones!
+
 ```javascript
 const alireza = {
     location: "Netherlands 🇳🇱",
-    currentFocus: "Ethical Hacking & Cybersecurity",
-    workingOn: ["TheHorseRace"],
-    openTo: ["Open Source", "FiveM Scripting", "Interesting Projects"],
-    funFact: "I turn coffee into code ☕️"
+    currentFocus: "Drone autoPilot & Software Development",
+    workingOn: ["Game Shop", "Transport Drone Prototype"],
+    openTo: ["Software Internships", "Open Source", "FiveM Scripting"],
 };
 ```
 
@@ -28,9 +28,9 @@ const alireza = {
 
 ## 🎯 Current Focus
 
-- 🔐 **Learning:** Ethical Hacking & Penetration Testing
-- 💻 **Building:** TheHorseRace - Racing horcse game
-- 🚗 **Developing:** TheHorseRace Integration
+- 🔐 **Learning:** Drone autoPilot & Software Development
+- 💻 **Building:** Game Shop - Transport Drone Prototype
+- 🚗 **Developing:** Drone autoPilot Integration
 - 🎮 **Creating:** FiveM Scripts & Resources
 
 ---
@@ -51,6 +51,7 @@ const alireza = {
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+![cPanel](https://img.shields.io/badge/cPanel-FF6C2C?style=for-the-badge&logo=cpanel&logoColor=white)
 
 ### Platforms
 ![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
@@ -88,16 +89,7 @@ const alireza = {
 - 🎨 Responsive design with gold & black theme
 
 [![View Project](https://img.shields.io/badge/View_Project-000000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/alireza928/RadioGaga)
-[![Live Demo](https://img.shields.io/badge/Live_Demo-FFD700?style=for-the-badge&logo=web&logoColor=black)](#)
 
----
-
-### 🚗 HA_CarPlay
-> Home Assistant CarPlay integration project
-
-**Status:** 🚧 In Development
-
-[![View Project](https://img.shields.io/badge/View_Project-000000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/alireza928/HA_carplay)
 
 ---
 
@@ -120,7 +112,8 @@ const alireza = {
 
 <div align="center">
 
-[![Discord](https://img.shields.io/badge/Discord_Server-Join_Now-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/5nX3Rwbphw)
+[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/alireza928)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://st1738846578.splsites.nl/)
 
 </div>
 
@@ -139,7 +132,6 @@ const alireza = {
 ## 🎯 2026 Goals
 
 - [ ] Contribute to 10+ open-source projects
-- [ ] Complete ethical hacking certification
 - [ ] Build and deploy 5 full-stack projects
 - [ ] Master advanced PHP & MySQL techniques
 - [ ] Create 20+ FiveM resources
@@ -147,9 +139,6 @@ const alireza = {
 ---
 
 <div align="center">
-
-### ⚡ Fun Fact
-**I can debug code faster than I can fix my sleep schedule 😄**
 
 ---
 
