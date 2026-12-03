@@ -127,20 +127,7 @@ const alireza = {
 
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
 
-</div>
 
----
-
-## 🎯 2026 Goals
-
-- [ ] Contribute to 10+ open-source projects
-- [ ] Build and deploy 5 full-stack projects
-- [ ] Master advanced PHP & MySQL techniques
-- [ ] Create 20+ FiveM resources
-
----
-
-<div align="center">
 
 ---
 
